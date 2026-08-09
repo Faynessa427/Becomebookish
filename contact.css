@@ -1,0 +1,147 @@
+
+        body{    
+            background-color: rgb(89, 152, 172);
+            background-size: cover; 
+            color :rgb(3, 3, 41);  
+            align-items: center;
+            align-self: center;
+            margin: 0 auto;
+         } 
+            .bar {
+      background:rgb(19, 34, 39);
+      color: rgb(162, 224, 243);
+      margin-bottom: 20px;
+      padding: 13px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .bar h2 {
+      font-size: 1.2rem;
+    }
+
+    .menu-wrap {
+      position: relative;
+      margin-right: 0 auto;
+    }
+
+    .menu-toggle {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: #fff;
+      margin-right: 0;
+      margin: 4px 0;
+    }
+
+    .menu-links {
+      display: none;
+      position: absolute;
+      right: 0;
+      top: 40px;
+      border-radius: 15px;
+      background: rgb(174, 226, 241);
+      min-width: 140px;
+      z-index: 10;
+    }
+
+    .menu-links a {
+      display: block;
+      padding: 10px 8px;
+      color:rgb(19, 34, 39);
+      text-decoration: none;
+    }
+
+    .menu-links a:hover {
+      background: rgb(59, 112, 130);
+      border-radius: 15px;
+    }
+
+    .menu-links.open {
+      display: block;
+    } 
+     h1{
+        color: rgb(19, 34, 39);
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        text-decoration: underline;
+        margin-top: 0;
+        padding-left: 10px;
+     }
+     p{
+        color: rgb(19, 34, 39);
+        padding-left: 12px;
+     }
+       #name {  
+         align-items: center;
+         align-self: center;
+         border-radius: 10px;  
+         height: 30px;  
+         color: rgb(174, 226, 241);  
+         width: 60%;  
+         margin-left: 10px;
+         background: rgb(36, 67, 77);  
+       }  
+         #email {  
+         align-items: center;
+         align-self: center;
+         border-radius: 10px;  
+         height: 30px;  
+         color: rgb(174, 226, 241);  
+         width: 60%;  
+         margin-left: 10px;
+         background: rgb(36, 67, 77);  
+       }  
+         textarea {  
+         align-items: center;
+         align-self: center;
+         border-radius: 10px;  
+         height: 110px;  
+         color: rgb(174, 226, 241);  
+         width: 85%;  
+         margin-left: 10px;
+         background: rgb(41, 70, 79);  
+       }  
+              #button{  
+         background: rgb(19, 34, 39);  
+         margin-top:20px;  
+         padding-left:10px;  
+         padding-right:10px;  
+         padding-top:10px;  
+         color: rgb(174, 226, 241);
+         padding-bottom:10px;  
+         border:none;  
+         margin-left: 10px;
+         border-radius:10px;  
+         box-shadow:0 0 5px white;  
+       }  
+       #submit a{  
+         text-decoration: none;
+         color: rgba(174, 226, 241);  
+         font-weight:bold;  
+        }  
+       #messageError{
+        color: rgb(30, 52, 58) ;
+        font-size: 26px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+       }
+       #messageError h3{
+        font-size: 10px;
+       }
+      
+        .contact-box{
+            background-color:rgb(19, 34, 39) ;
+            color: rgba(174, 226, 241);
+            padding: 10px 10px 10px 10px ;
+            margin-top: 30px;
+        }
